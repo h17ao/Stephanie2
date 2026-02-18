@@ -1,0 +1,13 @@
+# Python 3.10+ required
+
+# Third-party packages
+requests
+
+# Standard library (no pip install needed):
+# - json
+# - os
+# - sys
+# - threading
+# - time
+# - datetime
+# - tkinter (included with Python on macOS/Windows; on Linux: sudo apt-get install python3-tk)
